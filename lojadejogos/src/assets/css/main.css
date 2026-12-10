@@ -1,0 +1,279 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #eef2ff;
+  background: #090d18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(91, 33, 182, 0.35), transparent 32rem),
+    #090d18;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.1rem clamp(1.25rem, 5vw, 4rem);
+  background: rgba(13, 18, 32, 0.92);
+  border-bottom: 1px solid #283149;
+}
+
+.brand {
+  color: #a78bfa;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+nav a {
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.55rem;
+  color: #bbc4d8;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.router-link-active {
+  color: #ffffff;
+  background: #5b21b6;
+}
+
+main {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.home-page,
+.page {
+  padding: clamp(2.5rem, 7vw, 5rem) clamp(1.25rem, 5vw, 3rem);
+}
+
+.hero-card,
+.game-form,
+.game-card,
+.empty-state {
+  background: #111827;
+  border: 1px solid #283149;
+  border-radius: 1rem;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+}
+
+.hero-card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem);
+  text-align: center;
+}
+
+.hero-card p:not(.eyebrow) {
+  max-width: 610px;
+  margin: 1.25rem auto 2rem;
+  color: #bbc4d8;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #a78bfa;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
+  line-height: 1.08;
+}
+
+h2 {
+  margin-bottom: 0.75rem;
+  color: #f8fafc;
+}
+
+.page-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.page-heading h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.game-count {
+  padding: 0.45rem 0.75rem;
+  color: #d8b4fe;
+  background: rgba(91, 33, 182, 0.25);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.game-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.25rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+label {
+  color: #d7ddea;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  color: #f8fafc;
+  background: #0a1020;
+  border: 1px solid #39445e;
+  border-radius: 0.55rem;
+}
+
+input:focus {
+  outline: 3px solid rgba(167, 139, 250, 0.2);
+  border-color: #a78bfa;
+}
+
+.primary-button,
+.danger-button {
+  border: 0;
+  border-radius: 0.55rem;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.primary-button {
+  color: #ffffff;
+  background: #6d28d9;
+}
+
+.primary-button:hover {
+  background: #7c3aed;
+}
+
+.danger-button {
+  color: #fecaca;
+  background: #451a22;
+}
+
+.danger-button:hover {
+  background: #651f2b;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.platform {
+  margin-bottom: 0.55rem;
+  color: #a78bfa;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.price {
+  margin-bottom: 0;
+  color: #86efac;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.empty-state {
+  padding: 2rem;
+  color: #bbc4d8;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .game-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .game-form .primary-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header,
+  .page-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  nav a {
+    flex: 1;
+    text-align: center;
+  }
+
+  .game-form {
+    grid-template-columns: 1fr;
+  }
+
+  .game-form .primary-button {
+    width: 100%;
+  }
+}
